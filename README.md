@@ -62,7 +62,7 @@ streamlit run app.py
 
 ## 🌍 Live Demo
 
-(After deployment, add your link here)
+(https://retail-eda-project-ihzuskumnjg6fzmsrhxj3s.streamlit.app/)
 
 ---
 
